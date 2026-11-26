@@ -1,5 +1,7 @@
 # Exoplanet Regression: Can Regression Rediscover Physics?
 
+![tests](https://github.com/Mohdsuhail06/exoplanet-regression/actions/workflows/tests.yml/badge.svg)
+
 The final project of the **Regression** part of my ML journey. I used NASA's catalogue of **6,473 confirmed
 planets around other stars** and asked a simple question: if I give linear regression only the numbers,
 can it find the laws of physics by itself?
